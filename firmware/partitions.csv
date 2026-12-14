@@ -1,0 +1,5 @@
+# Name,    Type, SubType, Offset,    Size,      Flags
+# The app partition is the size of a Launcher slot (0x160000), so the build fails if it won't fit.
+nvs,       data, nvs,     0x9000,    0x5000,
+factory,   app,  factory, 0x10000,   0x160000,
+coredump,  data, coredump,0xFF0000,  0x10000,
